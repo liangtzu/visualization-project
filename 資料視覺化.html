@@ -1,0 +1,355 @@
+
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天然災害對南投觀光及農產業的衝擊</title>
+    <style>
+  :root {
+    --cherry-blossom: #edafb8;
+    --powder-petal: #f7e1d7;
+    --dust-grey: #dedbd2;
+    --ash-grey: #b0c4b1;
+    --iron-grey: #4a5759;
+    --text-main: #757574;
+    --white-bg: #ffffff;
+  }
+
+  body {
+    font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 2; /* 增加行高，提升閱讀的呼吸感 */
+    color: var(--text-main);
+    margin: 0;
+    padding: 80px 20px;
+    background: linear-gradient(180deg, #b0c4b1 0%, #dedbd2 100%);
+    background-attachment: fixed;
+  }
+
+  .report-container {
+    background-color: rgba(255, 255, 255, 0.95); /* 仿夏木樂的半透明潔淨感 */
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 100px 80px; /* 加大內距，營造高端品牌感 */
+    border-radius: 30px;
+    box-shadow: 0 30px 60px rgba(74, 87, 89, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px); /* 玻璃擬態效果 */
+  }
+
+  /* 仿夏木樂風格的標題設計 */
+  h1 {
+    text-align: center;
+    font-size: 42px;
+    color: var(--iron-grey);
+    letter-spacing: 0.1em;
+    margin-bottom: 60px;
+    position: relative;
+    font-weight: 900;
+  }
+
+  /* 裝飾性的小標題 (靈感來自 Simular 的副標題設計) */
+  h1::before {
+    content: "RESEARCH REPORT";
+    display: block;
+    font-size: 14px;
+    color: var(--cherry-blossom);
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: 30px;
+    color: var(--iron-grey);
+    margin: 80px 0 30px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--powder-petal); /* 輕柔的下劃線 */
+    display: flex;
+    align-items: center;
+  }
+
+  /* 標題前的裝飾方塊 */
+  h3::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: var(--ash-grey);
+    margin-right: 15px;
+    border-radius: 2px;
+    transform: rotate(45deg);
+  }
+
+  h4 {
+    font-size: 24px;
+    color: var(--iron-grey);
+    margin-top: 40px;
+    font-weight: 700;
+  }
+
+  p {
+    text-align: justify;
+    text-indent: 0; /* 現代設計通常不縮排，改用段落間距 */
+    margin-bottom: 35px;
+    font-size: 19px;
+    color: #666;
+    letter-spacing: 0.05em;
+  }
+
+  /* 仿官網團隊介紹的網格設計 */
+  .author-info {
+    display: grid;
+    /* 根據您的截圖設定為五欄位，若人數變動會自動調整 */
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 5px;
+    margin: 40px 0 50px 0;
+    padding: 5px 0;
+    border-top: 1px solid var(--powder-petal);
+    border-bottom: 1px solid var(--powder-petal);
+  }
+
+  .author-card {
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.3s ease;
+  }
+
+  .author-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .author-dept {
+    display: block;
+    font-size: 14px;
+    color: var(--cherry-blossom);
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    font-weight: 600;
+  }
+
+  .author-name {
+    display: block;
+    font-size: 18px;
+    color: var(--iron-grey);
+    font-weight: 700;
+  }
+
+  /* 行動裝置適應：螢幕太窄時自動換行 */
+  @media (max-width: 600px) {
+    .author-info {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  /* Tableau 卡片化設計 */
+  .tableau-wrapper {
+    background: #fff;
+    padding: 20px;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    margin: 50px 0;
+    border: 1px solid #f0f0f0;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  }
+
+  .tableau-wrapper:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 50px rgba(0,0,0,0.12);
+  }
+
+  .chart-caption {
+    text-align: center;
+    font-size: 15px;
+    color: var(--iron-grey);
+    margin-top: 20px;
+    font-weight: 500;
+    opacity: 0.8;
+  }
+
+  /* 加入平滑滾動效果 */
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+  </head>
+  <body>
+    <div class="report-container">
+      <h1>天然災害對南投觀光及農產業的衝擊</h1>
+
+<div class="author-info">
+  <div class="author-card">
+    <span class="author-dept">112213032</span>
+    <span class="author-name">王茂綸</span>
+  </div>
+  <div class="author-card">
+    <span class="author-dept">112213016</span>
+    <span class="author-name">陳詩穎</span>
+  </div>
+  <div class="author-card">
+    <span class="author-dept">112213027</span>
+    <span class="author-name">陳亮孜</span>
+  </div>
+  <div class="author-card">
+    <span class="author-dept">112213082</span>
+    <span class="author-name">陳柏丞</span>
+  </div>
+  <div class="author-card">
+    <span class="author-dept">112213057</span>
+    <span class="author-name">趙麗珊</span>
+  </div>
+</div>
+
+      <h3>研究動機與主題背景</h3>
+
+<h4>爲什麽選這個主題？</h4>
+
+      <p>
+        本研究選擇南投縣作為分析對象，主要原因在於其經濟結構高度依賴觀光與農業，且經常受到颱風、豪雨等天災影響，因此適合用來探討災害對地方經濟之衝擊。此外，作為在埔里就學的大學生，我們對南投這片土地有更直接且深刻的生活經驗。無論是課餘出遊、打工，或是日常生活接觸的在地商家與觀光景點都與觀光產業息息相關。但我們發現每逢連續降雨或颱風來襲時，街道上的人潮明顯減少，部分店家生意受到影響，甚至暫停營業，這些現象讓我們切身感受到天氣與地方經濟之間的連動關係。
+      </p>
+
+      <h4>南投縣作為研究代表</h4>
+
+      <div class='tableauPlaceholder' id='viz1776874478408' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768742581170&#47;sheet0&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='_17768742581170&#47;sheet0' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768742581170&#47;sheet0&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776874478408');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">台灣各產業5年平均收入圓餅圖(圖一)</div>
+
+      <p>
+        台灣之產業結構呈現高度多元化，涵蓋農業、工業及服務業等不同部門。其中，農林漁牧業於整體經濟體系中之產值占比約為2%左右。從總體經濟角度觀之，其比重相對較低，似乎對整體經濟影響有限。然而，此一比例並不足以全面反映農業於各區域經濟發展中的實際重要性。事實上，在部分特定地區，農業仍扮演關鍵且不可替代之角色。
+      </p>
+      <p>
+        以南投縣為例，其地理環境以山地及丘陵地形為主，平原面積相對有限，致使大型工業發展條件受限。在此情況下，農業因較能適應當地自然條件，遂逐漸發展為地方主要經濟活動之一。此外，南投縣盛產茶葉及多樣化水果作物，並結合休閒觀光產業，發展出具有地方特色之觀光農業模式，不僅提升農產品附加價值，提供穩定之就業機會，並構成當地居民重要之收入來源，亦促進農產品加工、物流運輸及觀光服務等相關產業之發展，形成具整合性之地方經濟體系。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776874500103' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;x_&#47;x_17768743847670&#47;sheet0&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='x_17768743847670&#47;sheet0' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;x_&#47;x_17768743847670&#47;sheet0&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776874500103');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">111年各縣市農戶數統計(圖二)</div>
+
+      <p>
+        由圖二可知，雖然南投縣的農業占比並非全台最高，但農業仍可被視為支撐當地經濟發展的重要支柱之一，對地方社會與經濟具有長期且深遠的影響。
+      </p>
+
+      <h3>南投縣農業之重要性與脆弱性</h3>
+
+<h4>農業在南投地方經濟中的角色</h4>
+
+      <p>
+        進一步從數據分析南投縣在全台農業體系中的位置，可以更清楚理解其作為研究對象的代表性。根據「各縣市農產產值排名圖」(圖三)顯示，南投縣的近十年農產總值排名全台第四，顯示其在全國農業生產中占有重要地位。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776869359559' style='position: relative'><noscript><a href='#'><img alt='103-113年各縣市農產產值總計排名表 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;10&#47;103-110_17768678745880&#47;sheet0&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='103-110_17768678745880&#47;sheet0' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;10&#47;103-110_17768678745880&#47;sheet0&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776869359559');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">各縣市農產產值排名圖(圖三)</div>
+      <div class='tableauPlaceholder' id='viz1776869419953' style='position: relative'><noscript><a href='#'><img alt='112年 全台各縣市農業天然災害損失分佈圖 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;PB&#47;PBHGY9HY6&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='path' value='shared&#47;PBHGY9HY6' /> <param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;PB&#47;PBHGY9HY6&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776869419953');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">各縣市農業災損比較圖(圖四)</div>
+
+      <p>
+        然而，從「各縣市農業災損比較圖」(圖四) 可以發現，在全台各縣市的112年度災損統計中，南投縣的受災金額位居前列。此結果一方面反映南投農業規模較大，另一方面亦顯示其農業活動在面對天然災害時具有較高的受影響程度。
+      </p>
+      <p>
+        又由於南投的觀光資源與農業生產高度重疊，一旦天然災害發生，受衝擊的將不只是單一產業，而是「農業」與「觀光」雙核心同時面臨風險，因此南投極適合作為觀察產業連鎖反應的研究對象。
+      </p>
+
+      <h4>天然災害對南投農業生產之實質衝擊</h4>
+
+      <div class='tableauPlaceholder' id='viz1776869396380' style='position: relative'><noscript><a href='#'><img alt='103-113年縣市產值排名變動圖 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;10&#47;103-113_17768681063020&#47;sheet4&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='103-113_17768681063020&#47;sheet4' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;10&#47;103-113_17768681063020&#47;sheet4&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776869396380');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">產值排名變動圖(圖五)</div>
+      <div class='tableauPlaceholder' id='viz1776869632068' style='position: relative'><noscript><a href='#'><img alt='南投歷年災害損失與次數 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768680481540&#47;sheet3&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='_17768680481540&#47;sheet3' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768680481540&#47;sheet3&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776869632068');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">南投歷年災害損失與次數圖(圖六)</div>
+
+      <p>
+        因此在上述背景下，我們進一步分析天然災害對農業生產的實際影響，觀察「產值排名變動圖」(圖五)和「南投歷年災害損失與次數圖」(圖六)可以發現，南投的產值排名變動與災害發生呈現一定程度的關聯性。儘管南投農業具備一定的競爭韌性，但在 105 年、108 年、110 年以及 112 年，隨著災害頻率上升，產值排名均出現顯著下墜，顯示天然災害可能為影響南投農業競爭力波動的重要因素之一。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776869714522' style='position: relative'><noscript><a href='#'><img alt='南投歷年災害損失組成 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17766236051080&#47;sheet2_1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='_17766236051080&#47;sheet2_1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17766236051080&#47;sheet2_1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776869714522');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">南投歷年災害損失組成圖(圖七)</div>
+
+      <p>
+        此外，從「南投歷年災害損失組成圖」(圖七)可進一步觀察不同類型災害對農業的影響差異。結果顯示，雨害、乾旱與颱風為主要的農業損失來源，其中以雨害與乾旱所占比例最高。此結果顯示南投農業對降雨條件具有一定程度的敏感性。一方面，過量降雨可能導致農地淹水與作物受損；另一方面，降雨不足則會影響作物生長與產量。再加上颱風所帶來的強風與豪雨，進一步加劇農業損失的風險。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776869805084' style='position: relative'><noscript><a href='#'><img alt='112 年事件時序圖 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;11&#47;112_17768681483280&#47;sheet5&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='112_17768681483280&#47;sheet5' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;11&#47;112_17768681483280&#47;sheet5&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776869805084');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">112 年農損事件時序累計圖(圖八)</div>
+
+      <p>
+        針對受災最嚴重的 112 年度，根據「112 年農損事件時序累計圖」(圖八)顯示，當年度呈現出複合性特徵。年初 2-3 月的乾旱貢獻了超過 55% 的總損失，造成農業產值在第一季便大幅失血；隨後 8 月的卡努颱風則引發了第二波顯著的累計損失(約 41% 的占比)。這種「先乾後淹」的極端天氣轉變，不僅直接損壞農作物，也對農業設施造成影響。
+      </p>
+      <p>
+        綜合上述分析可以發現，當天然災害的影響呈現累積或複合型態時，其衝擊將超過農業短期調適能力，進而導致產值波動與競爭力下降，並可能進一步影響整體區域經濟的穩定性。
+      </p>
+
+      <h3>氣候對觀光活動的影響</h3>
+
+      <h4>降雨量與觀光遊客數之關係分析</h4>
+
+      <p>
+        承接前文對南投縣農業受天然災害影響之探討，本段進一步從觀光面向切入，分析降雨條件對觀光人次之影響，以探討天然災害對地方經濟之另一層面衝擊。
+      </p>
+      <p>
+        首先，透過「月遊客數與降雨量趨勢圖」(圖九)可觀察南投主要觀光景點於不同月份之遊客數與雨量變化情形。整體而言，各景點之遊客數呈現一定程度之季節性變動，例如在暑假期間（約7至9月）遊客人次普遍較高，顯示假期因素對觀光活動具有顯著影響。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776870020166' style='position: relative'><noscript><a href='#'><img alt='南投主要景點月遊客數與降雨量變化趨勢圖 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768678853880&#47;2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='_17768678853880&#47;2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768678853880&#47;2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776870020166');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">
+        南投主要景點月遊客數與降雨量變化趨勢圖(圖九)
+      </div>
+
+      <p>
+        然而，若進一步釐清降雨量與遊客數之間之關聯性「降雨量與遊客數散點圖」（圖十），可發現兩者之間並未呈現完全一致之變動關係，在部分月份中，即使降雨量增加遊客數仍維持在一定水準，顯示觀光活動並非完全受天氣條件主導，降雨量與觀光人次之間整體相關性偏低，部分具代表性之景點（如日月潭）對氣候變動具備較高之承受能力。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776870058377' style='position: relative'><noscript><a href='#'><img alt='2022降雨量與遊客數關係散點圖 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768679619390&#47;1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='_17768679619390&#47;1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768679619390&#47;1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776870058377');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">降雨量與遊客數關係散點圖(圖十)</div>
+
+      <p>
+        綜合上述分析結果可知，降雨量雖為影響觀光活動之重要因素之一，但並非唯一決定因子。實際遊客數之變動，仍同時受到季節性、假期安排、景點特性及交通條件等多重因素影響。
+      </p>
+
+      <h4>天然災害對南投遊客人數之影響分析</h4>
+
+      <div class='tableauPlaceholder' id='viz1776870773324' style='position: relative'><noscript><a href='#'><img alt='南投山區重大災害事件對遊客數衝擊（2020–2025） ' src='https://public.tableau.com/app/profile/.79575854/viz/20202025_17772052608810/20202025?publish=yes' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='20202025_17772052608810/20202025' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768670297880&#47;20202025&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776870773324');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">
+        南投山區重大災害事件對遊客數衝擊分析（2020–2025）(圖十一)
+      </div>
+
+      <p>
+        透過時間序列方式呈現南投山區遊客數之長期變化趨勢，並標示重大天然災害事件（如颱風、地震及旱災）。從圖中(圖十一)可以明顯觀察到，當災害事件發生時，遊客數往往出現顯著下滑，例如卡努颱風期間，遊客數降至整體期間之低點，顯示外部衝擊對觀光需求具有直接影響。
+      </p>
+      <p>
+        因此，下圖(圖十二)說明天然災害不僅會影響遊客數量，且其影響具有即時性與短期衝擊特性。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776870871735' style='position: relative'><noscript><a href='#'><img alt='天然災害影響遊客數幅度 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768669652770&#47;sheet1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='_17768669652770&#47;sheet1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768669652770&#47;sheet1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776870871735');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">天然災害影響遊客數幅度(圖十二)</div>
+
+      <p>
+        本圖呈現南投山區各主要景點在重大災害發生前後之遊客數變動幅度。從結果可觀察到，不同景點對天然災害的反應存在顯著差異。部分景點在災害發生後出現明顯下降，例如奧萬大森林遊客園區與部分山區景點，其跌幅甚至超過40%，顯示其對災害衝擊具有較高敏感度。然而，亦有部分景點在災害後呈現正向成長，顯示其受影響程度相對較低，此現象說明，天然災害對觀光的影響並非均質，與景點的地理位置、交通可及性以及觀光型態密切相關。
+      </p>
+
+      <h3>災害對觀光實務與農產市場之衝擊比較</h3>
+
+      <p>
+        除整體趨勢分析外，我們固定同一時間2023年，比較特定代表性景點與農產市場之數據變化，掌握天然災害對區域經濟的衝擊。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776870940855' style='position: relative'><noscript><a href='#'><img alt='儀表板 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17767809913540&#47;1_1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='_17767809913540&#47;1_1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17767809913540&#47;1_1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776870940855');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='777px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">遊客數變化圖(圖十三)</div>
+
+      <p>
+        在觀光遊憩方面，根據清境農場、塔塔加遊憩區及奧萬大國家森林遊樂區之遊客數變化資料(圖十三)顯示，受卡努颱風(8月)及其引發之強降雨影響，三大遊憩區於八月份之遊客人數均急遽下滑至年度低點，反映出極端天氣對戶外觀光活動之直接抑制作用。隨後進入九月，各景點遊客數雖呈現緩步回升趨勢。
+      </p>
+
+      <div class='tableauPlaceholder' id='viz1776870971203' style='position: relative'><noscript><a href='#'><img alt='2023 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768394506030&#47;1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='_17768394506030&#47;1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;_1&#47;_17768394506030&#47;1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='zh-TW' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776870971203');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+      <div class="chart-caption">南投縣果菜市場交易量分析圖(圖十四)</div>
+
+      <p>
+        此外，天然災害對南投縣重要之農業產銷體系亦造成劇烈波動。以南投縣果菜市場交易量(圖十四)為分析對象，數據顯示在颱風(8月)來臨前一週，因市場預期心理影響，交易量曾出現大幅度上升之現象。然而，隨後因災損導致產地供應中斷，交易量轉為持續暴跌，並進一步推升交易均價向上攀升，呈現明顯之供需失衡。直至九月初，隨復耕與物流恢復，交易量才逐漸回穩且價格有所回落；顯示農業生產受氣候衝擊之影響深度，往往較觀光需求面更為持久。
+      </p>
+
+      <h3>最後結論</h3>
+
+      <p>
+        綜合研究分析結果可知，南投縣經濟結構主要仰賴觀光與農業兩大產業，而此兩者皆高度受到天然災害之影響。當颱風、豪雨或土石流等災害發生時，不僅會導致觀光景點遊客人次明顯下降，亦會直接造成農作物損失及農業生產中斷，顯示災害對當地經濟具有多重且同步之衝擊。
+      </p>
+      <p>
+        因此，未來在區域發展規劃上，應重視災害風險管理與產業調適策略，以降低災害對地方經濟之衝擊並提升其韌性。
+      </p>
+    </div>
+  </body>
+</html>
